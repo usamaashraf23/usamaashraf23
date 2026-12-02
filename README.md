@@ -4,8 +4,8 @@
 <br/>
 
 <p align="left">
-  🌱 I'm currently learning <strong>C#, ASP.NET Core</strong><br/>
-  💬 Ask me about <strong>JavaScript, React, Tailwind CSS</strong><br/>
+  🌱 I'm currently learning <strong>AI/ML, OCR, Voice Agents</strong><br/>
+  💬 Ask me about <strong>JavaScript, C#, ASP.NET Core, React JS, Angular Js, Nest JS, Material UI, Tailwind CSS, PostgreSQL</strong><br/>
   📫 Reach me at <strong>usamaashraf47@yahoo.com</strong>
 </p>
 
